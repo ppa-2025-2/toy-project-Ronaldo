@@ -1,0 +1,14 @@
+POST /api/v1/tickets HTTP/1.1
+Host: localhost:8080
+Content-Type: application/json
+
+{
+     "criador": "1",
+     "responsavel": "3",
+     "destinatario": "2",
+     "observadores": [1],
+     "objeto": "teste",
+     "acao": "teste",
+     "detalhes": "teste",
+     "localizacao": "teste"
+}
